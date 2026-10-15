@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<example>
+	<name>Get actuators current</name>
+	<folder_name>Example_GetActuatorCurrent</folder_name>
+	<title>Get actuator current</title>
+	<module_description>Get actuator current.</module_description>
+	<detailed_description>Get actuator current.</detailed_description>
+	<source>Example_GetActuatorCurrent.cpp</source>
+	<bin>Example_GetActuatorCurrent</bin>
+	<type>0</type>
+</example>

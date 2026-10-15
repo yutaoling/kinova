@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinova Control</title>
+<link rel="stylesheet" href="/static/app.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+<div class="identity"><h1>Kinova Control</h1><span id="robot-model">Unknown robot</span><span id="robot-serial"></span></div>
+<div class="toolbar"><button id="home" class="motion-button" type="button">Home</button><button id="retract" class="motion-button" type="button">Retract</button><button id="stop" class="stop" type="button">Stop</button></div>
+</header>
+<div class="status-bar" role="status"><strong id="status">Connecting</strong><span id="message"></span><span id="motion-progress"></span></div>
+<div id="notice" class="notice" role="alert" hidden></div>
+<div id="library-errors" class="notice" role="alert" hidden></div>
+<nav class="views" aria-label="Pages"><button id="control-tab" type="button" class="selected" aria-selected="true" aria-controls="control-view">Control</button><button id="sequence-tab" type="button" aria-selected="false" aria-controls="sequence-view">Sequences</button><button id="data-tab" type="button" aria-selected="false" aria-controls="data-view">Data</button></nav>
+<section id="control-view">
+<section class="panel" id="positions-panel">
+<div class="panel-heading"><h2>Positions</h2></div>
+<div class="storage-row"><label for="position-name">Name</label><input id="position-name" type="text" autocomplete="off" maxlength="64" pattern="[A-Za-z][A-Za-z0-9 _-]{0,63}"><button id="capture" type="button">Capture</button><select id="position-list" aria-label="Saved position"><option value="">Select position</option></select><button id="position-load" type="button">Load</button></div>
+<div class="storage-row"><label for="position-motion">Motion</label><select id="position-motion"><option value="joint">Joint</option><option value="cartesian">Cartesian</option></select><label for="position-order">Order</label><select id="position-order"><option value="sequential">Arm then gripper</option><option value="simultaneous">Arm and gripper together</option></select><button id="position-execute" class="motion-button" type="button">Execute</button></div>
+</section>
+<section class="panel">
+<div class="panel-heading"><h2>Joints</h2><button id="joint-all" class="motion-button" type="button">Move All</button></div>
+<div class="table-scroll"><table class="controls"><thead><tr><th>Axis</th><th>Position (deg)</th><th>Velocity (deg/s)</th><th>Jog</th><th>Speed (deg/s)</th><th>Target (deg)</th><th></th></tr></thead><tbody id="joint-rows"></tbody></table></div>
+</section>
+<section class="panel">
+<div class="panel-heading"><h2>Cartesian</h2><div class="inline"><label for="frame">Frame</label><select id="frame"><option value="native">Native</option><option value="base">Base</option><option value="tool">Tool</option></select><button id="cartesian-all" class="motion-button" type="button">Move All</button></div></div>
+<div class="table-scroll"><table class="controls"><thead><tr><th>Axis</th><th>Position</th><th>Velocity</th><th>Jog</th><th>Speed</th><th>Target</th><th></th></tr></thead><tbody id="cartesian-rows"></tbody></table></div>
+</section>
+<section class="panel">
+<div class="panel-heading"><h2>Gripper</h2><button id="gripper-all" class="motion-button" type="button">Move All</button></div>
+<div class="table-scroll"><table class="controls"><thead><tr><th>Axis</th><th>Position (SDK units)</th><th>Velocity (SDK units/s)</th><th>Jog</th><th>Speed (SDK units/s)</th><th>Target (SDK units)</th><th></th></tr></thead><tbody id="gripper-rows"></tbody></table></div>
+</section>
+<section class="panel"><div class="panel-heading"><h2>Tolerances</h2></div><div id="global-tolerances" class="tolerance-grid"></div></section>
+</section>
+<section id="sequence-view" hidden>
+<section class="panel" id="quick-panel"><div class="panel-heading"><h2>Quick Actions</h2></div><div id="quick-slots" class="quick-grid"></div></section>
+<section class="panel" id="flows-panel"><div class="panel-heading"><h2>Sequences</h2></div><div class="storage-row"><label for="flow-name">Name</label><input id="flow-name" type="text" autocomplete="off" maxlength="64" pattern="[A-Za-z][A-Za-z0-9 _-]{0,63}"><button id="flow-save" type="button">Save</button><select id="flow-list" aria-label="Saved sequence"><option value="">Select sequence</option></select><button id="flow-load" type="button">Load</button></div></section>
+<section class="panel" id="editor-panel"><div class="panel-heading"><h2>Sequence</h2><div class="inline"><button id="sequence-new" type="button">New</button><button id="sequence-play" class="motion-button" type="button">Play</button></div></div><div class="program-workspace"><aside class="palette"><h3>Positions</h3><div id="position-palette"></div></aside><div class="program-column"><div id="flow-editor" aria-label="Sequence editor"></div></div></div></section>
+</section>
+<section id="data-view" hidden>
+<section class="panel"><div class="panel-heading"><h2>Positions</h2><button id="data-refresh" type="button">Refresh</button></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Name</th><th>New name</th><th>Actions</th></tr></thead><tbody id="data-positions"></tbody></table></div></section>
+<section class="panel"><div class="panel-heading"><h2>Sequences</h2></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Name</th><th>New name</th><th>Actions</th></tr></thead><tbody id="data-flows"></tbody></table></div></section>
+</section>
+</main>
+</body>
+</html>

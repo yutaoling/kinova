@@ -1,0 +1,182 @@
+{
+  "name": "put_and_pick_2",
+  "steps": [
+    {
+      "position": "m0",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "m1",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "m2",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "m3",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "m4",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "preset": "home",
+      "dwell": 0.0
+    },
+    {
+      "position": "pick0",
+      "motion": "joint",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "pick1",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "pick2",
+      "motion": "joint",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "pick3",
+      "motion": "cartesian",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    },
+    {
+      "position": "pick4",
+      "motion": "joint",
+      "order": "simultaneous",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      }
+    }
+  ],
+  "schema": "kinova.control.flows",
+  "schema_version": 1,
+  "saved_at": "2026-10-15T06:42:15.430413+00:00"
+}

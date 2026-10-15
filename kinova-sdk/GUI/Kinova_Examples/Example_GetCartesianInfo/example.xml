@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<example>
+	<name>Get cartesian info</name>
+	<folder_name>Example_GetCartesianInfo</folder_name>
+	<title>Get cartesian info</title>
+	<module_description>Shows how to get the cartesian command and position.</module_description>
+	<detailed_description>Shows how to get the cartesian command and position.</detailed_description>
+	<source>Example_GetCartesianInfo.cpp</source>
+	<bin>Example_GetCartesianInfo</bin>
+	<type>0</type>
+</example>

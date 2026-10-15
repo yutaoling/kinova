@@ -1,0 +1,229 @@
+{
+  "reason": "Arm motion is blocked or its target is unreachable.",
+  "event": "sequence_interrupted",
+  "error": true,
+  "motion": {
+    "kind": "flow",
+    "step": 4,
+    "total": 11,
+    "preset": null,
+    "group": null,
+    "phase": "arm",
+    "block": {
+      "position": "a2",
+      "motion": "cartesian",
+      "order": "sequential",
+      "timing": "speed",
+      "speed": 100.0,
+      "duration": 3.0,
+      "dwell": 0.0,
+      "tolerances": {
+        "joint": 1.0,
+        "position": 2.0,
+        "orientation": 1.0,
+        "gripper": 20.0,
+        "grip": 340.0,
+        "settle": 0.5
+      },
+      "target": {
+        "name": "a2",
+        "joints": [
+          -142.4567413330078,
+          221.0935516357422,
+          102.9795913696289,
+          2133.96142578125,
+          76.89815521240234,
+          -5532.0458984375
+        ],
+        "cartesian": [
+          371.3170289993286,
+          -339.2271399497986,
+          215.82159399986267,
+          -174.88723958498662,
+          -0.11817493250356892,
+          59.89866215293663
+        ],
+        "gripper": [
+          -3.0,
+          0.0
+        ],
+        "serial": "PJ00900006535349-0",
+        "model": "Jaco V2 Service",
+        "motion": "joint"
+      }
+    }
+  },
+  "snapshot": {
+    "time": 5138.862398175,
+    "joints_time": 5138.862380425,
+    "cartesian_time": 5138.860500816,
+    "fifo_time": 5138.858377725,
+    "joints": [
+      -142.30772399902344,
+      221.35264587402344,
+      102.7630844116211,
+      2133.69287109375,
+      76.46733093261719,
+      -5172.1513671875
+    ],
+    "joint_velocity": [
+      -0.001405619651131056,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_velocity_sdk": [
+      -0.009765625,
+      0.0,
+      -0.009765625,
+      0.0,
+      -0.014204544946551323,
+      0.0
+    ],
+    "cartesian": [
+      370.88942527770996,
+      -338.7080430984497,
+      212.43269741535187,
+      -174.52558106843443,
+      0.030427345494069655,
+      60.516486914310136
+    ],
+    "cartesian_velocity": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gripper": [
+      0.0,
+      0.0
+    ],
+    "gripper_velocity": [
+      0.0,
+      0.0
+    ],
+    "fingers_raw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fingers_velocity_raw": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "fingers_ready": [
+      true,
+      true,
+      true
+    ],
+    "gripper_ready": [
+      true,
+      true
+    ],
+    "fault": false,
+    "fault_reasons": [],
+    "joystick": false,
+    "joystick_available": true,
+    "joystick_source": "Controller ownership and validated physical-owner joystick telemetry; controller-specific getter unsupported",
+    "frame": 0,
+    "retract_type": 5,
+    "controller": 0,
+    "serial": "PJ00900006535349-0",
+    "model": "Jaco V2 Service",
+    "identity_verified": true,
+    "identity_source": "Verified live robot configuration",
+    "identity_aliases": [
+      "PJ00900006535349-0"
+    ],
+    "firmware": "6.2.8",
+    "code_version": 393736,
+    "preset_source": "Verified native Home and Retract pose captures; direct native joint trajectories",
+    "presets_available": [
+      "home",
+      "retract"
+    ],
+    "fifo": 1,
+    "voltage": 23.464923858642578,
+    "temperatures": [
+      33.779998779296875,
+      38.70000076293945,
+      31.1200008392334,
+      38.29999923706055,
+      38.209999084472656,
+      36.040000915527344
+    ],
+    "finger_temperatures": [
+      38.13584899902344,
+      38.703163146972656,
+      38.120025634765625
+    ],
+    "comm_errors": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "finger_comm_errors": [
+      0,
+      0,
+      0
+    ],
+    "api_enabled": false,
+    "quick_status": {
+      "Finger1Status": 1,
+      "Finger2Status": 1,
+      "Finger3Status": 1,
+      "RetractType": 5,
+      "RetractComplexity": 0,
+      "ControlEnableStatus": 1,
+      "ControlActiveModule": 3,
+      "ControlFrameType": 0,
+      "CartesianFaultState": 0,
+      "ForceControlStatus": 0,
+      "CurrentLimitationStatus": 1,
+      "RobotType": 3,
+      "RobotEdition": 0,
+      "TorqueSensorsStatus": 0
+    },
+    "system_status": {
+      "JoystickActive": 1,
+      "RetractStatus": 5,
+      "DrinkingMode": 0,
+      "ArmLaterality": 0,
+      "TranslationActive": 0,
+      "RotationActive": 0,
+      "FingersActive": 0,
+      "WarningOverchargeForce": 0,
+      "WarningOverchargeFingers": 0,
+      "WarningLowVoltage": 0,
+      "MajorErrorOccured": 0
+    },
+    "communication": {
+      "ErrorsMainSPICount": 0,
+      "ErrorsExternalSPICount": 0,
+      "ErrorsMainCANCount": 36066,
+      "ErrorsExternalCANCount": 0
+    },
+    "current": 0.17724519968032837,
+    "power": 4.159045219421387,
+    "startup_time": 20319.77300368093,
+    "flash_error_log_enabled": false,
+    "native_limits": {
+      "context": "cartesian",
+      "group_speeds": [
+        0.15000000596046448,
+        0.8000000715255737
+      ],
+      "gripper_speed": 6000.0
+    },
+    "actuator_inventory_count": 9
+  },
+  "captured_at": "2026-10-13T14:31:10.183736+00:00"
+}

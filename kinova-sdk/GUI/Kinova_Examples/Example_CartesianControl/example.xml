@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<example>
+	<name>Cartesian control</name>
+	<folder_name>Example_CartesianControl</folder_name>
+	<title>Cartesian control</title>
+	<module_description>Move the robot in Cartesian control.</module_description>
+	<detailed_description>Move the robot in Cartesian control.</detailed_description>
+	<source>Example_CartesianControl.cpp</source>
+	<bin>Example_CartesianControl</bin>
+	<type>2</type>
+</example>

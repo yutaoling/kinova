@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<example>
+	<name>Admittance</name>
+	<folder_name>Example_Admittance</folder_name>
+	<title>Admittance</title>
+	<module_description>Start admittance control.</module_description>
+	<detailed_description>Start admittance control.</detailed_description>
+	<source>Example_Admittance.cpp</source>
+	<bin>Example_Admittance</bin>
+	<type>1</type>
+</example>

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<example>
+	<name>Get torque values</name>
+	<folder_name>Example_GetTorqueValue</folder_name>
+	<title>Get torque value</title>
+	<module_description>Get torque values.</module_description>
+	<detailed_description>Get torque values.</detailed_description>
+	<source>Example_GetTorqueValue.cpp</source>
+	<bin>Example_GetTorqueValue</bin>
+	<type>0</type>
+</example>

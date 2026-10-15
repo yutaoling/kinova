@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<example>
+	<name>Temperature monitoring</name>
+	<folder_name>Example_MonitorTemp</folder_name>
+	<title>Get cartesian info</title>
+	<module_description>Shows temperature of all actuators.</module_description>
+	<detailed_description>Shows temperature of all actuators.</detailed_description>
+	<source>Example_MonitorTemp.cpp</source>
+	<bin>Example_MonitorTemp</bin>
+	<type>0</type>
+</example>

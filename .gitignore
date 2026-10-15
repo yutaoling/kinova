@@ -1,0 +1,18 @@
+
+# Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 本机配置及凭据
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+.ssh/
+id_ed25519
+id_rsa

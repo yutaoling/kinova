@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "serial": "PJ00900006535349-0",
+      "model": "Jaco V2 Service",
+      "firmware": "6.2.8",
+      "joint_count": 6,
+      "source": "Verified native Home and Retract pose captures; direct native joint trajectories",
+      "positions": {
+        "home": {
+          "joints_deg": [
+            275.3275,
+            167.3956,
+            57.2656,
+            240.9695,
+            82.6765,
+            75.683
+          ],
+          "tolerance_deg": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "expected_retract_type": 1,
+          "recorded_at": [
+            "2026-10-04T00:42:33.942774",
+            "2026-10-04T00:53:10.258569"
+          ],
+          "source_files": [
+            "/home/u96/awork/arm10/ThreeRobot_20261004_2007/ThreeRobot/logs/device_status_20261004_004234.json",
+            "/home/u96/awork/arm10/ThreeRobot_20261004_2007/ThreeRobot/logs/device_status_20261004_005310.json"
+          ],
+          "repeat_max_difference_deg": [
+            0.0011,
+            0.0025,
+            0.0012,
+            0.0015,
+            0.0044,
+            0.0109
+          ]
+        },
+        "retract": {
+          "joints_deg": [
+            270.1626,
+            150.0433,
+            26.8465,
+            267.7591,
+            5.3266,
+            99.8337
+          ],
+          "tolerance_deg": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ],
+          "expected_retract_type": 3,
+          "recorded_at": [
+            "2026-10-04T00:35:26.413691",
+            "2026-10-04T00:48:25.501904"
+          ],
+          "source_files": [
+            "/home/u96/awork/arm10/ThreeRobot_20261004_2007/ThreeRobot/logs/device_status_20261004_003526.json",
+            "/home/u96/awork/arm10/ThreeRobot_20261004_2007/ThreeRobot/logs/device_status_20261004_004825.json"
+          ],
+          "repeat_max_difference_deg": [
+            0.0057,
+            0.006,
+            0.0007,
+            0.0028,
+            0.0011,
+            0.001
+          ]
+        }
+      },
+      "configuration": {
+        "Laterality": 0,
+        "ComplexRetractActive": 0,
+        "RetractedPositionAngle": 60.0,
+        "RetractedPositionCount": 0,
+        "RobotConfigSelect": 1
+      }
+    }
+  ]
+}
